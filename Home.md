@@ -1,4 +1,4 @@
-How to use Sublime text
+## How to use Sublime text
 
 # List 1
 # List 2
